@@ -106,7 +106,7 @@ def crear_producto(request):
     if form.is_valid():
         form.cleaned_data["nombre"] = form.cleaned_data["nombre"].strip().capitalize()
         form.save()
-        messages.success(request, "Producto creado")
+        messages.success(request, "Producto creado correctamente")
         return redirect("ventas:listar_productos")
     return render(request, "productos/crear.html", {"form": form})
 
