@@ -13,5 +13,8 @@ db.sqlite3
 # VS Code
 .vscode/
 
+# PyCharm
+.idea/
+
 # Logs
 *.log
